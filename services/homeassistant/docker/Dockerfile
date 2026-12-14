@@ -1,4 +1,4 @@
-FROM homeassistant/home-assistant:2026.10
+FROM homeassistant/home-assistant:2026.12
 
 COPY docker/start.sh /tmp/start.sh
 
